@@ -178,12 +178,19 @@ header p.role{font-size:16px;color:var(--ink);font-weight:500;margin:0 0 14px}
 </div></section>
 
 <style>
-#contact p{margin:0 0 10px;color:var(--mute)}
+.ct{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ct li{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;min-height:44px;border-bottom:1px solid var(--line)}
+.ct span{color:var(--mute);font-size:14px}
+.ct a{overflow-wrap:anywhere;font-weight:500}
 footer{padding:28px 0 40px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 </style>
 <section id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p>The best way to reach me is on <a href="https://www.linkedin.com/in/zachary-street/">LinkedIn</a>. My code is on <a href="https://github.com/ZachStreet">GitHub</a>.</p>
+  <ul class="ct">
+    <li><span>Email</span><a href="mailto:zacharylucas.street@gmail.com">zacharylucas.street@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/zachary-street/">linkedin.com/in/zachary-street</a></li>
+    <li><span>GitHub</span><a href="https://github.com/ZachStreet">github.com/ZachStreet</a></li>
+  </ul>
 </div></section>
 <footer><div class="wrap">© <span id="y">2026</span> Zachary Street</div></footer>
 
