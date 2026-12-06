@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zachary Street</title>
-<meta name="description" content="Zachary Street: systems engineer and QUT science student in Brisbane. Networking, security, Python and SQL.">
+<meta name="description" content="Zachary Street: IT systems and security engineer (part-time) in Brisbane who does serious data analysis. Microsoft 365, backup, networking, Python and SQL.">
 <meta property="og:title" content="Zachary Street">
-<meta property="og:description" content="Systems engineer and QUT science student in Brisbane. Networking, security, Python and SQL.">
+<meta property="og:description" content="IT systems and security engineer (part-time) in Brisbane who does serious data analysis.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#151515);--ink:light-dark(#111,#ddd);--mute:light-dark(#555,#999);--rule:light-dark(#bbb,#444);--link:light-dark(#0645ad,#8ab4f8);--visited:light-dark(#5a3696,#c58af9)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -36,10 +36,12 @@ footer{margin-top:32px;font-size:14px;color:var(--mute)}
 <main>
 
 <h1>Zachary Street</h1>
-<p class="sub">Brisbane · Support Delivery &amp; Systems Engineer at Rivernet Communications · BSc (Biological Sciences, Data Science minor), QUT</p>
-<a href="#experience">Experience</a> · <p class="top"><a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#contact">Contact</a></p>
+<p class="sub">IT systems and security engineer (part-time) who does serious data analysis · Brisbane</p>
+<p class="top"><a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#contact">Contact</a></p>
 
-<p>I'm a final-year science student at QUT, and I work part-time in managed services at Rivernet. At work I do security and access audits, Commvault backup and recovery, and help the senior engineers with network changes. I'm studying for the CCNA. At uni and in my own time I use Python and SQL on data. I'm most interested in roles where infrastructure meets data, and I'm open to internships and graduate roles in Brisbane.</p>
+<p>Since February 2026 I've worked part-time as a Support Delivery &amp; Systems Engineer at Rivernet Communications, a managed service provider. I do security and access audits, Commvault backup and recovery, and Microsoft 365 administration, and help the senior engineers with network changes. I'm studying for the CCNA.</p>
+<p>My projects below show how I work with data: rebuilding published figures from the raw sources, checking them against the official numbers, and saying where the official story doesn't hold up.</p>
+<p>I'm finishing a BSc (Biological Sciences major, Data Science minor) at QUT, graduating November 2027 and available full-time after that. I'm open to internships now.</p>
 
 
 <h2 id="experience">Experience</h2>
@@ -61,9 +63,11 @@ footer{margin-top:32px;font-size:14px;color:var(--mute)}
 <p>High-volume customer service.</p>
   
 <h2 id="projects">Projects</h2>
+<p>I build these with AI coding tools. I decide the questions and the method, and I check the output: the ED data passes structural checks on every quarter, the ramping figures are reconciled against Queensland Health's own published numbers and agree with the ED project where the two overlap, and Outage has automated tests that play every puzzle through to its fix.</p>
 
 <h3>Why Queensland EDs keep missing the 4-hour target</h3>
 <p class="meta">2026 · Python, pandas, SQLite, matplotlib · <a href="https://github.com/ZachStreet/qld-ed-performance">code and write-up</a></p>
+<p><strong>Result:</strong> cleaned five years of inconsistent Queensland Health files into one checked dataset, and showed the 4-hour decline is mostly admitted patients waiting for a ward bed.</p>
 <p>I looked into ED 4-hour wait times after a personal experience at the Princess Alexandra Hospital. It turned out to have the lowest 4-hour rate of Queensland's 26 major EDs, at 30.2% in Sep 2025.</p>
 <p>Five years of Queensland Health emergency department open data (Dec 2020 to Sep 2025): 20 quarterly files, 105 hospitals, about 12,600 rows. The share of patients leaving the ED within 4 hours fell from 74.1% to 55.8% statewide. Urgent attendances rose 22%, but the bigger change was in admitted patients getting a ward bed within 4 hours, which fell from 53% to 31%. The problem is mostly bed block, not slow ED care.</p>
 <img src="img/ed-4-hour-rate.png" alt="Line chart: share of Queensland ED patients leaving within 4 hours, falling from 74.1% in Dec 2020 to 55.8% in Sep 2025 statewide and to 46.8% across the 26 major EDs." width="1600" height="736">
@@ -72,6 +76,7 @@ footer{margin-top:32px;font-size:14px;color:var(--mute)}
 
 <h3>Follow-up: did ambulance ramping really improve?</h3>
 <p class="meta">2026 · Python, pandas, statsmodels, matplotlib · <a href="https://github.com/ZachStreet/qld-ramping">code and write-up</a></p>
+<p><strong>Result:</strong> rebuilt Queensland Health's ramping figures from its Power BI reports, matched all 8 hospital rates quoted in its media release, and found its 44.8% baseline compares a single month to a quarter.</p>
 <p>After talking the first project over with a registered nurse, I went back to dig further into the problem and what could be done about it. Queensland Health had just reported that ambulance ramping at the 26 major hospitals fell to 35.5% in the June 2026 quarter, from 44.8% a year earlier. That didn't fit with patients spending longer in those same EDs.</p>
 <p>I joined monthly ambulance off-stretcher data to quarterly ED data for the 26 hospitals, Mar 2023 to Jun 2026. There's no download for the ambulance data, so I wrote a scraper for the Power BI reports it's published in. Ramping really did fall, but the ED 4-hour rate dropped from 49.7% to 47.1%, and admitted patients getting a bed within 4 hours dropped from 30.4% to 28.5%. Ambulance crews are handing over faster, but the hospitals don't look any less full. The 44.8% also matches the single month of June 2025, not the quarter (42.6%), so like for like the fall was 7.2 points, not 9.3.</p>
 <img src="img/ramping-vs-ed.png" alt="Line chart, 26 major Queensland EDs by quarter, Mar 2023 to Sep 2026: ambulance patients waiting over 30 minutes fell to 35.4% in Jun 2026, while ED patients staying over 4 hours rose to 52.9% and admitted patients waiting over 4 hours for a bed rose to 71.5%." width="1600" height="800">
@@ -79,9 +84,11 @@ footer{margin-top:32px;font-size:14px;color:var(--mute)}
 <p>On what can be done: faster handover gets ambulances back on the road, but on its own it doesn't shorten anyone's stay. Across all 14 quarters, when a hospital offloaded ambulances faster, its ED also did slightly better, which fits both being driven by how full the hospital is. Over the same period, patients ready to leave but waiting for aged care or NDIS support rose to about 1,400, around a tenth of public hospital beds. The data points to getting patients out of hospital, not the ambulance bay, as the place to fix.</p>
 
 <h3>Outage: daily network troubleshooting puzzles</h3>
-<p class="meta">2026 · JavaScript · <a href="https://play-outage.netlify.app/">play it</a> · <a href="https://github.com/ZachStreet/Outage1">source</a></p>
+<p class="meta">2026 · JavaScript, Node.js, Netlify Functions · <a href="https://play-outage.netlify.app/">play it</a> · <a href="https://github.com/ZachStreet/Outage1">source</a></p>
+<p><strong>Result:</strong> a working Cisco-style network simulator in the browser, with a serverless leaderboard API and automated tests.</p>
 <p>I made Outage while studying for the CCNA. Cisco Packet Tracer is a useful study tool, but I found the UI clunky, and I wanted a more game-like way to test the skills I was learning.</p>
-<p>It's a practice site for CCNA students. Each day there's a rack of five broken networks, from easy to hard, each with one fault: a shut port, a wrong VLAN, a missing route. You find it in a simulated Cisco-style console (<code>show ip interface brief</code>, <code>configure terminal</code>, <code>ping</code>), fix it, and prove the fix with a ping. It's still a prototype.</p>
+<p>It's a practice site for CCNA students. Each day there's a rack of five broken networks, from easy to hard, each with one fault: a shut port, a wrong VLAN, a missing route. You find it in a simulated Cisco-style console (<code>show ip interface brief</code>, <code>configure terminal</code>, <code>ping</code>), fix it, and prove the fix with a ping.</p>
+<p>This is my engineering project. The simulator models VLANs and trunks, static routes and OSPF, ACLs, DHCP and NAT. Scores go to a leaderboard API that runs as Netlify serverless functions and validates and ranks each run. Unit tests cover the engine and the leaderboard rules, and an end-to-end test plays every puzzle in a headless browser. It's still a prototype.</p>
 
 <!-- To add a project: copy an <h3> + .meta + <p> group above and paste it here. -->
 
